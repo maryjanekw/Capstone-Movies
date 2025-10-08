@@ -14,9 +14,9 @@ public class MovieWatchlist {
         System.out.println(" Welcome to your Movie Watchlist!");
         while (running) {
             System.out.println("\nChoose an option:");
-            System.out.println("1. Add a movie");
-            System.out.println("2. Display all the movies");
-            System.out.println("3. Give a movie a rating");
+            System.out.println("1. Add a movie.");
+            System.out.println("2. Display all the movies.");
+            System.out.println("3. Give a movie a rating.");
             System.out.print("> ");
             int choice = scanner.nextInt();
             scanner.nextLine(); // clear ENTER
